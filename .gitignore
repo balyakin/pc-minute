@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# PyInstaller and build output
+build/
+dist/
+*.spec
+*.manifest
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local reports, temp files, and logs
+/PcMinute-win-x64.zip
+/pc-minute*.html
+.pc-minute-*.tmp
+*.log
+
+# Internal task spec, not part of the published repository
+TZ-pc-minute.md
