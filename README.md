@@ -7,13 +7,13 @@
 [![psutil 7.2.2](https://img.shields.io/badge/psutil-7.2.2-2E7D32.svg)](https://pypi.org/project/psutil/7.2.2/)
 [![Windows build pending](https://img.shields.io/badge/Windows%20build-pending-orange.svg)](#status)
 
-[![PcMinute showing a finished recording](docs/screenshot.png)](docs/screenshot.png)
+[![PcMinute preview with a delay marked at 1.500 seconds](docs/screenshot.png)](docs/screenshot.png)
+
+*Both screenshots use English labels and six seconds of demo data. The app and its HTML reports are in Russian.*
 
 PcMinute records one minute of CPU load, physical memory use, and the busiest program names on a Windows 11 PC. Hit start, do the thing that makes the machine stutter, press **Mark delay** when it does. Save one HTML file. Attach it to the ticket.
 
 That is the whole product. No service, no agent sitting in the tray, no network call, no telemetry. The report opens offline in Edge or Firefox on some other machine.
-
-The screenshot above is the real Tk window with the demo fixture loaded, captured under Xvfb on Linux. No Windows chrome was harmed, or included.
 
 ## Why this exists
 
@@ -41,7 +41,8 @@ What never gets read: command lines, full paths, user names, window titles, envi
 ## The report
 
 <p align="center">
-  <a href="docs/report.png"><img src="docs/report.png" alt="Offline HTML report from the demo fixture: summary, press moment, CPU peak, and interval table" width="820"></a>
+  <a href="docs/report.png"><img src="docs/report.png" width="820"
+    alt="Offline HTML report showing a CPU peak of 75% in the marked interval and a three-second gap"></a>
 </p>
 
 One static UTF-8 file. No JavaScript, no external fonts, images, or links; styles live in a `<style>` block. The layout uses relative units, wraps long process names, gives the table its own horizontal scroll on narrow windows, and keeps every label when printed. Browser zoom at 200% hides nothing. The marked row is identified by the text «Момент нажатия», not by colour alone.
